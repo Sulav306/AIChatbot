@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "892119267570",
+    "project_id": "aichatbot-febfc",
+    "storage_bucket": "aichatbot-febfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892119267570:android:3ba667cad4c6ba6775b86b",
+        "android_client_info": {
+          "package_name": "com.sulav.chatbot.aichatbot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892119267570-uaqjoh8bo7qmbtscmh80eoi066dskc2k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1iqSShygEWiPsU7FPPK6o1zstlJGD3Rk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892119267570-uaqjoh8bo7qmbtscmh80eoi066dskc2k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

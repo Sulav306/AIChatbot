@@ -5,9 +5,6 @@
 // Running that command against your own Firebase project will overwrite
 // this file with your real project's config values (apiKey, appId, etc.)
 // for each platform. Do NOT hand-edit these values — regenerate instead.
-//
-// This placeholder exists so the project compiles out of the box; replace
-// it before running the app. See README.md, section "Firebase setup".
 
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
@@ -24,29 +21,19 @@ class DefaultFirebaseOptions {
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
         return android;
-      case TargetPlatform.iOS:
-        return ios;
       default:
         throw UnsupportedError(
-          'DefaultFirebaseOptions are not supported for this platform.',
+          'DefaultFirebaseOptions are only configured for Android right now. '
+              'Run `flutterfire configure` and select iOS to add it.',
         );
     }
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'REPLACE_WITH_YOUR_ANDROID_API_KEY',
-    appId: 'REPLACE_WITH_YOUR_ANDROID_APP_ID',
-    messagingSenderId: 'REPLACE_WITH_YOUR_SENDER_ID',
-    projectId: 'REPLACE_WITH_YOUR_PROJECT_ID',
-    storageBucket: 'REPLACE_WITH_YOUR_PROJECT_ID.appspot.com',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'REPLACE_WITH_YOUR_IOS_API_KEY',
-    appId: 'REPLACE_WITH_YOUR_IOS_APP_ID',
-    messagingSenderId: 'REPLACE_WITH_YOUR_SENDER_ID',
-    projectId: 'REPLACE_WITH_YOUR_PROJECT_ID',
-    storageBucket: 'REPLACE_WITH_YOUR_PROJECT_ID.appspot.com',
-    iosBundleId: 'com.yourcompany.aichatapp',
+    apiKey: 'AIzaSyC1iqSShygEWiPsU7FPPK6o1zstlJGD3Rk',
+    appId: '1:892119267570:android:3ba667cad4c6ba6775b86b',
+    messagingSenderId: '892119267570',
+    projectId: 'aichatbot-febfc',
+    storageBucket: 'aichatbot-febfc.firebasestorage.app',
   );
 }
