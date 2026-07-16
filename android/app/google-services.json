@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "169267214514",
+    "project_id": "aichatbot-8c073",
+    "storage_bucket": "aichatbot-8c073.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169267214514:android:0be9f27aa70ec7dc1ef1ab",
+        "android_client_info": {
+          "package_name": "com.sulav.chatbot.ai_chatbot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyzKCZaMtvHk7C1InQ3Fiy9lNbogK8Fuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
